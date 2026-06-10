@@ -1,4 +1,4 @@
-# 
+# Léger Letta (MemGPT) scripts. Avec mémoire contextuelle et tests automatisés — optimisé pour des performances et une efficacité maximales.
 
 
 
